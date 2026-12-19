@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-musevideo2"
+description = "ComfyUI custom nodes for Meta Muse Video 2 (muse-video-2.0) supporting both Meta Model API (BYOK) and Comfy Router."
+version = "0.1.0"
+license = {text = "MIT"}
+dependencies = ["requests>=2.31.0", "Pillow>=10.0.0", "numpy>=1.24.0", "av>=12.0.0"]
+
+[project.urls]
+Repository = "https://github.com/farazshaikh/ComfyUI-MuseVideo2"
+
+[tool.comfy]
+PublisherId = "farazshaikh"
+DisplayName = "ComfyUI-MuseVideo2"
+Icon = ""
